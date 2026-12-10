@@ -22,6 +22,8 @@ Meaningful changes to ALXPRGS shared standards, guidance, templates, and workflo
 
 ### Changed
 
+- Уточнён приоритет собственной локальной среды для проверок; ALX-3 Workspace — ограниченный резерв для чатовых агентов, тяжёлые проверки только по отдельному разрешению. [Инженерный стандарт](standards/engineering/ENGINEERING.md), [шаблон AGENTS](templates/AGENTS.md).
+
 - Сокращён инженерный стандарт, добавлен указатель применимости, самостоятельная работа агента, адресная проверка и контроль бюджета GitHub Actions; обязательная релизная приёмка сохранена. [Стандарт](standards/engineering/ENGINEERING.md).
 
 - Updated project instructions, design-spec template, and adoption guidance to apply the administrator guide standard whenever a project has an administrative interface. ([implementation](https://github.com/alxprgstech/.github/commit/1c2ff6f8618ab74e3dd9ee2465fe6ca9799db788))
