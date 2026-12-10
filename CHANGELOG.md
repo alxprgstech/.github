@@ -22,6 +22,8 @@ Meaningful changes to ALXPRGS shared standards, guidance, templates, and workflo
 
 ### Changed
 
+- Сокращён инженерный стандарт, добавлен указатель применимости, самостоятельная работа агента, адресная проверка и контроль бюджета GitHub Actions; обязательная релизная приёмка сохранена. [Стандарт](standards/engineering/ENGINEERING.md).
+
 - Updated project instructions, design-spec template, and adoption guidance to apply the administrator guide standard whenever a project has an administrative interface. ([implementation](https://github.com/alxprgstech/.github/commit/1c2ff6f8618ab74e3dd9ee2465fe6ca9799db788))
 - Updated the visual style guide with read-only SSO and MP observations, removing fixed SSO-derived color examples and clarifying that both are optional, distinct references. ([design standard](standards/design/ALXPRGS_DESIGN_LANGUAGE_v1.md), [implementation](https://github.com/alxprgstech/.github/commit/1c2ff6f8618ab74e3dd9ee2465fe6ca9799db788))
 - Translated project templates into Russian and aligned design guidance with product-specific visual choices; localized issue forms, the pull request template, quality workflow labels, engineering/security standards, organization profile, and design reviewer profile. ([templates](templates/), [implementation](https://github.com/alxprgstech/.github/commit/1c2ff6f8618ab74e3dd9ee2465fe6ca9799db788))
